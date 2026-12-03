@@ -25,7 +25,7 @@ export const resumeData = {
   experience: [
     {
       period: "07/2022 — 06/2026",
-      company: "The Key Technology GmbH · Berlin",
+      company: "the key – technology GmbH · Berlin",
       role: "Full Stack Developer",
       details: [
         "Owned features end-to-end as primary developer for six web applications and two React Native apps in a two-developer team, from clarifying requirements with the client through implementation, testing and release.",
@@ -203,7 +203,7 @@ export const resumeDataDe = {
   experience: [
     {
       period: "07.2022 – 06.2026",
-      company: "The Key Technology GmbH · Berlin",
+      company: "the key – technology GmbH · Berlin",
       role: "Full Stack Developer",
       details: [
         "Verantwortete Funktionen durchgängig als Hauptentwicklerin für sechs Webanwendungen und zwei React-Native-Apps in einem zweiköpfigen Team – von der Klärung der Anforderungen mit dem Kunden über Implementierung und Tests bis zum Release.",
