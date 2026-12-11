@@ -161,11 +161,7 @@ export const resumeData = {
     {
       category: "Development & CI/CD",
       description: "Version control, automation and containers",
-      skills: [
-        "Git",
-        "GitHub Actions",
-        "Docker",
-      ],
+      skills: ["Git", "GitHub Actions", "Docker"],
     },
     {
       category: "AI Integration",
@@ -187,6 +183,13 @@ export const resumeData = {
         "An authenticated React and NestJS application using PostgreSQL and Prisma to track net worth and investments through yearly charts and a configurable dashboard whose widget layout persists for each user. Includes two predefined, user-scoped Gemini tools for financial analysis, frontend and backend tests, Docker Compose, and separate GitHub Actions CI workflows.",
       tags: ["React", "NestJS", "PostgreSQL", "Prisma", "Gemini"],
       href: "https://github.com/lauratro/personal-finance-tracker",
+    },
+    {
+      name: "SEO Audit Tool – Work in Progress",
+      description:
+        "A full-stack SEO auditing application under development using Next.js, NestJS and TypeScript, combining my background in online marketing with software development. The project follows a structured AI-assisted development workflow using Claude Code, implementation plans, Architecture Decision Records (ADRs), architectural guidelines and incremental implementation with testing and code review.",
+      tags: ["Next.js", "NestJS", "TypeScript", "SEO", "Claude Code"],
+      href: "https://github.com/lauratro/seo_audit",
     },
   ],
 } as const;
@@ -328,6 +331,11 @@ export const resumeDataDe = {
       ...resumeData.projects[0],
       description:
         "Authentifizierte React- und NestJS-Anwendung mit PostgreSQL und Prisma zur Erfassung von Nettovermögen und Investitionen mit Jahresdiagrammen und einem konfigurierbaren Dashboard, dessen Widget-Anordnung pro Nutzer gespeichert wird. Enthält zwei vordefinierte, nutzerbezogene Gemini-Tools für Finanzanalysen, Frontend- und Backend-Tests, Docker Compose sowie separate GitHub-Actions-CI-Workflows.",
+    },
+    {
+      ...resumeData.projects[1],
+      description:
+        "Eine Full-Stack-Anwendung für SEO-Audits, die mit Next.js, NestJS und TypeScript entwickelt wird und meinen Hintergrund im Online-Marketing mit der Softwareentwicklung verbindet. Das Projekt folgt einem strukturierten, KI-gestützten Entwicklungsworkflow mit Claude Code, Implementierungsplänen, Architecture Decision Records (ADRs), Architekturrichtlinien sowie schrittweiser Umsetzung mit Tests und Code-Reviews.",
     },
   ],
 } as const;
